@@ -14,7 +14,7 @@
         "creationDate": "2026-05-11",
         "date": "2026-06-11",
         "isLocalDir": true,
-        "dirName": "SITE_CAROMETRO",
+        "dirName": "site_carometro",
         "collaborators": [
             "Minoru Yamanaka",
             "Augusto Gottsfritz"
@@ -36,7 +36,7 @@
         "creationDate": "2026-05-20",
         "date": "2026-05-20",
         "isLocalDir": true,
-        "dirName": "SITE_CHATBOT_MACKENZIE_DESENVOLVIMENTO",
+        "dirName": "site_chatbot_mackenzie_desenvolvimento",
         "collaborators": [
             "Minoru Yamanaka",
             "Guilherme Vergara"
@@ -58,7 +58,7 @@
         "creationDate": "2026-05-19",
         "date": "2026-05-19",
         "isLocalDir": true,
-        "dirName": "SITE_CORRECAO_DE_PROVAS",
+        "dirName": "site_correcao_de_provas",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -80,7 +80,7 @@
         "creationDate": "2026-05-21",
         "date": "2026-05-21",
         "isLocalDir": true,
-        "dirName": "SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO",
+        "dirName": "site_de_grade_horaria_semanal_desenvolvimento",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -101,7 +101,7 @@
         "creationDate": "2026-06-06",
         "date": "2026-06-06",
         "isLocalDir": true,
-        "dirName": "SITE_DIARIO_ACADEMICO_MACKENZIE_DESENVOLVIMENTO - Copia",
+        "dirName": "site_diario_academico_mackenzie_desenvolvimento_copia",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -124,7 +124,7 @@
         "creationDate": "2026-05-14",
         "date": "2026-06-22",
         "isLocalDir": true,
-        "dirName": "SITE_DOCUMENTOS",
+        "dirName": "site_documentos",
         "collaborators": [
             "Minoru Yamanaka",
             "Margarete Jesus",
@@ -147,7 +147,7 @@
         "creationDate": "2026-06-19",
         "date": "2026-06-19",
         "isLocalDir": true,
-        "dirName": "SITE_DOCUMENTOS_TESTES",
+        "dirName": "site_documentos_testes",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -170,7 +170,7 @@
         "creationDate": "2026-05-11",
         "date": "2026-07-02",
         "isLocalDir": true,
-        "dirName": "SITE_ENVIO_DE_ATIVIDADES",
+        "dirName": "site_envio_de_atividades",
         "collaborators": [
             "Minoru Yamanaka",
             "Márcia Soares",
@@ -194,7 +194,7 @@
         "creationDate": "2026-05-14",
         "date": "2026-05-18",
         "isLocalDir": true,
-        "dirName": "SITE_ENVIO_DE_IMPRESSOES",
+        "dirName": "site_envio_de_impressoes",
         "collaborators": [
             "Minoru Yamanaka",
             "Margarete Jesus",
@@ -216,7 +216,7 @@
         "creationDate": "2026-08-03",
         "date": "2026-08-03",
         "isLocalDir": true,
-        "dirName": "SITE_DASHBOARD_DE_MARKETING_FACULDADE_MACKENZIE",
+        "dirName": "site_dashboard_de_marketing_faculdade_mackenzie",
         "collaborators": [
             "Minoru Yamanaka",
             "Eduarda Coutinho",
@@ -240,7 +240,7 @@
         "creationDate": "2026-07-02",
         "date": "2026-07-22",
         "isLocalDir": true,
-        "dirName": "SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DASHBOARD",
+        "dirName": "site_mackenzie_academic_intelligence_dashboard",
         "collaborators": [
             "Minoru Yamanaka",
             "Guilherme Vergara"
@@ -314,7 +314,7 @@
         "creationDate": "2026-07-20",
         "date": "2026-08-03",
         "isLocalDir": true,
-        "dirName": "TP_CAIPIRA_MACKENZIE",
+        "dirName": "tp_caipira_mackenzie",
         "collaborators": [
             "Minoru Yamanaka",
             "Guilherme Vergara",
@@ -336,7 +336,7 @@
         "creationDate": "2026-07-28",
         "date": "2026-08-03",
         "isLocalDir": true,
-        "dirName": "SITE_DASHBOARD_DE_MARKETING_SIZE_MIDIAS_FINTECH",
+        "dirName": "site_dashboard_de_marketing_size_midias_fintech",
         "collaborators": [
             "Minoru Yamanaka",
             "Bruno Coutinho",
@@ -360,7 +360,7 @@
         "creationDate": "2026-07-01",
         "date": "2026-07-13",
         "isLocalDir": true,
-        "dirName": "SITE_AVALIACAO_360",
+        "dirName": "site_avaliacao_360",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -408,7 +408,7 @@
         "creationDate": "2026-07-08",
         "date": "2026-07-08",
         "isLocalDir": true,
-        "dirName": "SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB - Copia",
+        "dirName": "site_mackenzie_academic_intelligence_db_copia",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -431,7 +431,7 @@
         "creationDate": "2026-07-23",
         "date": "2026-08-06",
         "isLocalDir": true,
-        "dirName": "TP_CAIPIRA_MACKENZIE_DB",
+        "dirName": "tp_caipira_mackenzie_db",
         "collaborators": [
             "Minoru Yamanaka",
             "Guilherme Vergara",
@@ -450,7 +450,7 @@
         "creationDate": "2026-07-01",
         "date": "2026-08-10",
         "isLocalDir": true,
-        "dirName": "SITE_AVALIACAO_360_prototipo",
+        "dirName": "site_avaliacao_360_prototipo",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -509,7 +509,7 @@
         "creationDate": "2026-07-02",
         "date": "2026-07-23",
         "isLocalDir": true,
-        "dirName": "SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB",
+        "dirName": "site_mackenzie_academic_intelligence_db",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -666,7 +666,7 @@
         "creationDate": "2026-08-20",
         "date": "2026-08-20",
         "isLocalDir": true,
-        "dirName": "site_formulario_requisicao_aula_pratica_laboratório",
+        "dirName": "site_formulario_requisicao_aula_pratica_laboratorio",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -786,7 +786,7 @@
             "Minoru Yamanaka",
             "Guilherme Vergara"
         ],
-        "repoLink": "",
+        "repoLink": "https://github.com/minoru-yamanaka/medicina_mackenzie_documentos",
         "siteLink": ""
     },
     {
@@ -824,7 +824,7 @@
         "collaborators": [
             "Minoru Yamanaka"
         ],
-        "repoLink": "https://github.com/minoru-yamanaka/avaliacao_interpares_2sem26_21_09_26",
+        "repoLink": "https://github.com/minoru-yamanaka/site_integracao_avaliacoes",
         "siteLink": "https://avaliacao-interpares-2sem26-21-09-2.vercel.app/"
     },
     {
@@ -838,7 +838,7 @@
         "creationDate": "2026-10-26",
         "date": "2026-10-26",
         "isLocalDir": true,
-        "dirName": "site_integracao_avaliacoes - BACKUP 2026 10 26",
+        "dirName": "site_integracao_avaliacoes_backup_2026_10_26",
         "collaborators": [
             "Minoru Yamanaka"
         ],
@@ -878,11 +878,30 @@
         "creationDate": "2026-11-14",
         "date": "2026-11-14",
         "isLocalDir": true,
-        "dirName": "site_sistema_integrado_de_atas_e_evidencias_academicas _nde_e_colegiados",
+        "dirName": "site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados",
         "collaborators": [
             "Minoru Yamanaka"
         ],
-        "repoLink": "https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados](https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados",
+        "repoLink": "https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados",
+        "siteLink": "https://sitesistemaintegradodeataseevidenci.vercel.app/"
+    },
+    {
+        "id": "proj_entregavel_catalogo_projetos_mackenzie_3382",
+        "name": "📘 Catálogo de Tecnologias — Mackenzie Projects Hub",
+        "description": "> **Estrutura Oficial Padronizada em snake_case e Organizada por Títulos** > Mapeamento completo contendo o Título Oficial de cada aplicação em destaque, pasta técnica em snake_case, URLs ativas de acesso, repositórios GitHub e pareceres detalhados de finalidade. ---",
+        "techs": [
+            "JavaScript",
+            "HTML5",
+            "CSS3"
+        ],
+        "creationDate": "2026-11-24",
+        "date": "2026-11-26",
+        "isLocalDir": true,
+        "dirName": "entregavel_catalogo_projetos_mackenzie",
+        "collaborators": [
+            "Minoru Yamanaka"
+        ],
+        "repoLink": "https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados",
         "siteLink": "https://sitesistemaintegradodeataseevidenci.vercel.app/"
     }
 ]

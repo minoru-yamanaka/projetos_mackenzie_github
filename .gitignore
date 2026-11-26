@@ -18,8 +18,8 @@
 !projetos_e_colaboradores.txt
 !vercel.json
 !.vercelignore
-!ENTREGAVEL_CATALOGO_PROJETOS_MACKENZIE/
-!ENTREGAVEL_CATALOGO_PROJETOS_MACKENZIE/*
+!entregavel_catalogo_projetos_mackenzie/
+!entregavel_catalogo_projetos_mackenzie/*
 
 # =============================================================
 #  O que NÃO sobe (exemplos explícitos para clareza):

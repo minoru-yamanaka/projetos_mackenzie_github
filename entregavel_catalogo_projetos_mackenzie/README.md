@@ -1,67 +1,67 @@
 # 📘 Catálogo de Tecnologias — Mackenzie Projects Hub
 
-> **Estrutura Oficial Organizada por Títulos e Eixos Temáticos**  
-> Mapeamento completo contendo o Título Oficial de cada aplicação em destaque, pasta técnica, URLs ativas de acesso, repositórios GitHub e pareceres detalhados de finalidade.
+> **Estrutura Oficial Padronizada em snake_case e Organizada por Títulos**  
+> Mapeamento completo contendo o Título Oficial de cada aplicação em destaque, pasta técnica em snake_case, URLs ativas de acesso, repositórios GitHub e pareceres detalhados de finalidade.
 
 ---
 
 ## 📑 Índice Geral por Títulos de Seções
 
 ### 1. Governança Acadêmica, Atas e Gestão Documental
-- **01. [SIGA-NDE • Sistema Integrado de Atas e Evidências](#siga-nde--sistema-integrado-de-atas-e-evidências)** — `site_sistema_integrado_de_atas_e_evidencias_academicas _nde_e_colegiados`
-- **02. [Central de Documentos Mackenzie](#central-de-documentos-mackenzie)** — `SITE_DOCUMENTOS`
-- **03. [Ambiente de Testes - Documentos](#ambiente-de-testes---documentos)** — `SITE_DOCUMENTOS_TESTES`
+- **01. [SIGA-NDE • Sistema Integrado de Atas e Evidências](#siga-nde--sistema-integrado-de-atas-e-evidências)** — `site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados`
+- **02. [Central de Documentos Mackenzie](#central-de-documentos-mackenzie)** — `site_documentos`
+- **03. [Ambiente de Testes - Documentos](#ambiente-de-testes---documentos)** — `site_documentos_testes`
 - **04. [Acervo Documental Medicina Mackenzie](#acervo-documental-medicina-mackenzie)** — `medicina_mackenzie_documentos`
 
 ### 2. Avaliação de Aprendizagem, Metodologias Ativas (PBL) e Desempenho
 - **05. [Conversão de Notas & Teste do Progresso](#conversão-de-notas--teste-do-progresso)** — `conversao_de_notas_teste_do_progresso`
 - **06. [Portal de Avaliação Interpares PBL](#portal-de-avaliação-interpares-pbl)** — `site_integracao_avaliacoes`
-- **07. [Avaliação Interpares (Backup de Segurança 2026)](#avaliação-interpares-backup-de-segurança-2026)** — `site_integracao_avaliacoes - BACKUP 2026 10 26`
-- **08. [Portal de Avaliação 360](#portal-de-avaliação-360)** — `SITE_AVALIACAO_360`
-- **09. [Avaliação 360 (Protótipo)](#avaliação-360-protótipo)** — `SITE_AVALIACAO_360_prototipo`
-- **10. [Sistema de Correção de Provas](#sistema-de-correção-de-provas)** — `SITE_CORRECAO_DE_PROVAS`
+- **07. [Avaliação Interpares (Backup de Segurança 2026)](#avaliação-interpares-backup-de-segurança-2026)** — `site_integracao_avaliacoes_backup_2026_10_26`
+- **08. [Portal de Avaliação 360](#portal-de-avaliação-360)** — `site_avaliacao_360`
+- **09. [Avaliação 360 (Protótipo)](#avaliação-360-protótipo)** — `site_avaliacao_360_prototipo`
+- **10. [Sistema de Correção de Provas](#sistema-de-correção-de-provas)** — `site_correcao_de_provas`
 - **11. [MackMEDS - Gestão de Competências Médicas (V1)](#mackmeds---gestão-de-competências-médicas-v1)** — `site_competencias_mackmeds`
 - **12. [MackMEDS V2 - Sistema de Competências Médicas](#mackmeds-v2---sistema-de-competências-médicas)** — `site_competencias_mackmeds_2`
 - **13. [MackMEDS V3 - Matriz Avançada de Competências](#mackmeds-v3---matriz-avançada-de-competências)** — `site_competencias_mackmeds_3`
 - **14. [Pesquisa & Diagnóstico ENAMED](#pesquisa--diagnóstico-enamed)** — `site_enamed_pesquisa`
 
 ### 3. Inteligência Acadêmica, Gestão de Turmas e Dashboards Analíticos
-- **15. [Mackenzie Academic Intelligence Database](#mackenzie-academic-intelligence-database)** — `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB`
-- **16. [Academic Intelligence DB (Backup & Espelho)](#academic-intelligence-db-backup--espelho)** — `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB - Copia`
-- **17. [Mackenzie Academic Intelligence Dashboard](#mackenzie-academic-intelligence-dashboard)** — `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DASHBOARD`
-- **18. [Diário Acadêmico Mackenzie](#diário-acadêmico-mackenzie)** — `SITE_DIARIO_ACADEMICO_MACKENZIE_DESENVOLVIMENTO - Copia`
-- **19. [Grade Horária Semanal](#grade-horária-semanal)** — `SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO`
+- **15. [Mackenzie Academic Intelligence Database](#mackenzie-academic-intelligence-database)** — `site_mackenzie_academic_intelligence_db`
+- **16. [Academic Intelligence DB (Backup & Espelho)](#academic-intelligence-db-backup--espelho)** — `site_mackenzie_academic_intelligence_db_copia`
+- **17. [Mackenzie Academic Intelligence Dashboard](#mackenzie-academic-intelligence-dashboard)** — `site_mackenzie_academic_intelligence_dashboard`
+- **18. [Diário Acadêmico Mackenzie](#diário-acadêmico-mackenzie)** — `site_diario_academico_mackenzie_desenvolvimento_copia`
+- **19. [Grade Horária Semanal](#grade-horária-semanal)** — `site_de_grade_horaria_semanal_desenvolvimento`
 - **20. [Calendário Acadêmico Medicina Mackenzie](#calendário-acadêmico-medicina-mackenzie)** — `site_calendario_mackenzie_medicina`
 - **21. [Dashboard de Alocação de Equipes (MackTeam)](#dashboard-de-alocação-de-equipes-mackteam)** — `site_dashboard_alocacao_equipe_mackteam_allo`
 - **22. [Organograma & Perfis Profissionais (FCSV / Medicina)](#organograma--perfis-profissionais-fcsv--medicina)** — `site_mackenzie_fcsv_perfis_profissionais_time`
 
 ### 4. Ensino Prático, Estágios Supervisionados e Laboratórios
-- **23. [Requisição para Aula Prática e Laboratórios](#requisição-para-aula-prática-e-laboratórios)** — `site_formulario_requisicao_aula_pratica_laboratório`
+- **23. [Requisição para Aula Prática e Laboratórios](#requisição-para-aula-prática-e-laboratórios)** — `site_formulario_requisicao_aula_pratica_laboratorio`
 - **24. [Atividades ESAFA / ESF (1º Semestre 2026)](#atividades-esafa--esf-1º-semestre-2026)** — `atividades_esafa_alunos_1_sem_26`
 - **25. [Banco de Dados - Mecanismos de Homeostase](#banco-de-dados---mecanismos-de-homeostase)** — `site_mackenzie_mecanismos_de_homeostase_db`
 
 ### 5. Identificação Estudantil, Onboarding e Apoio ao Discente
-- **26. [Carômetro Mackenzie](#carômetro-mackenzie)** — `SITE_CAROMETRO`
+- **26. [Carômetro Mackenzie](#carômetro-mackenzie)** — `site_carometro`
 - **27. [Carômetro Oficial de Medicina Mackenzie](#carômetro-oficial-de-medicina-mackenzie)** — `site_carometro_medicina_mackenzie`
 - **28. [Portal de Onboarding Medicina Mackenzie](#portal-de-onboarding-medicina-mackenzie)** — `site_onboard_medicina_mackenzie`
 - **29. [Gerador de Declarações Acadêmicas](#gerador-de-declarações-acadêmicas)** — `site_gerador_de_declaracao_mackenzie`
 - **30. [Portal do Programa de Monitoria Acadêmica](#portal-do-programa-de-monitoria-acadêmica)** — `site_monitoria_da_faculdade_de_medicina_mackenzie`
 - **31. [Portal de Transferência e Equivalência Curricular](#portal-de-transferência-e-equivalência-curricular)** — `site_transferencia_e_a_equivalencia`
-- **32. [Envio de Atividades Acadêmicas](#envio-de-atividades-acadêmicas)** — `SITE_ENVIO_DE_ATIVIDADES`
-- **33. [Gerenciador de Impressões Mackenzie](#gerenciador-de-impressões-mackenzie)** — `SITE_ENVIO_DE_IMPRESSOES`
-- **34. [Chatbot Mackenzie (Desenvolvimento)](#chatbot-mackenzie-desenvolvimento)** — `SITE_CHATBOT_MACKENZIE_DESENVOLVIMENTO`
+- **32. [Envio de Atividades Acadêmicas](#envio-de-atividades-acadêmicas)** — `site_envio_de_atividades`
+- **33. [Gerenciador de Impressões Mackenzie](#gerenciador-de-impressões-mackenzie)** — `site_envio_de_impressoes`
+- **34. [Chatbot Mackenzie (Desenvolvimento)](#chatbot-mackenzie-desenvolvimento)** — `site_chatbot_mackenzie_desenvolvimento`
 
 ### 6. Qualidade Pedagógica e Avaliação Institucional (Feedback & NPS)
 - **35. [Formulário de Feedback dos Professores](#formulário-de-feedback-dos-professores)** — `site_fomulario_professores_feedback`
 - **36. [Portal de Avaliação NPS (2º Semestre 2026)](#portal-de-avaliação-nps-2º-semestre-2026)** — `site_nps_mackenzie_2sem26`
 
 ### 7. Marketing Educacional, Comunicação Digital e Métricas
-- **37. [Dashboard de Marketing | Faculdade Mackenzie](#dashboard-de-marketing-|-faculdade-mackenzie)** — `SITE_DASHBOARD_DE_MARKETING_FACULDADE_MACKENZIE`
-- **38. [Dashboard de Marketing Size Mídias Fintech](#dashboard-de-marketing-size-mídias-fintech)** — `SITE_DASHBOARD_DE_MARKETING_SIZE_MIDIAS_FINTECH`
+- **37. [Dashboard de Marketing | Faculdade Mackenzie](#dashboard-de-marketing-|-faculdade-mackenzie)** — `site_dashboard_de_marketing_faculdade_mackenzie`
+- **38. [Dashboard de Marketing Size Mídias Fintech](#dashboard-de-marketing-size-mídias-fintech)** — `site_dashboard_de_marketing_size_midias_fintech`
 
 ### 8. Eventos Acadêmicos, Cultura e Integração Comunitária
-- **39. [Portal TP Caipira Mackenzie](#portal-tp-caipira-mackenzie)** — `TP_CAIPIRA_MACKENZIE`
-- **40. [Banco de Dados TP Caipira Mackenzie](#banco-de-dados-tp-caipira-mackenzie)** — `TP_CAIPIRA_MACKENZIE_DB`
+- **39. [Portal TP Caipira Mackenzie](#portal-tp-caipira-mackenzie)** — `tp_caipira_mackenzie`
+- **40. [Banco de Dados TP Caipira Mackenzie](#banco-de-dados-tp-caipira-mackenzie)** — `tp_caipira_mackenzie_db`
 
 ---
 
@@ -71,7 +71,7 @@
 > *Soluções voltadas ao cumprimento de conformidade regulatória, padronização de atas institucionais do NDE e Colegiados, gestão normativa e preservação documental permanente.*
 
 ### 01. SIGA-NDE • Sistema Integrado de Atas e Evidências
-- **📁 Pasta Técnica de Tecnologia**: `site_sistema_integrado_de_atas_e_evidencias_academicas _nde_e_colegiados`
+- **📁 Pasta Técnica de Tecnologia**: `site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, Python, Docx Automations`
 - **🌐 URL de Acesso Online**: [https://sitesistemaintegradodeataseevidenci.vercel.app/](https://sitesistemaintegradodeataseevidenci.vercel.app/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados](https://github.com/minoru-yamanaka/site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados)
@@ -81,20 +81,20 @@
 ---
 
 ### 02. Central de Documentos Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DOCUMENTOS`
+- **📁 Pasta Técnica de Tecnologia**: `site_documentos`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_DOCFACIL](https://github.com/minoru-yamanaka/SITE_DOCFACIL)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_docfacil](https://github.com/minoru-yamanaka/site_docfacil)
 - **📝 Finalidade e Parecer Descritivo**:
   > Repositório digital institucional para armazenamento, consulta e download centralizado de regulamentos, manuais de estágio, normas de biossegurança, calendários e modelos de formulários acadêmicos. O portal padroniza o acesso a arquivos normativos essenciais para toda a comunidade acadêmica da saúde.
 
 ---
 
 ### 03. Ambiente de Testes - Documentos
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DOCUMENTOS_TESTES`
+- **📁 Pasta Técnica de Tecnologia**: `site_documentos_testes`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_DOCFACIL](https://github.com/minoru-yamanaka/SITE_DOCFACIL)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_docfacil](https://github.com/minoru-yamanaka/site_docfacil)
 - **📝 Finalidade e Parecer Descritivo**:
   > Ambiente de homologação e validação experimental voltado ao teste de novos formatos, estruturas de metadados e rotinas de upload de documentos acadêmicos antes de entrarem em ambiente de produção. Permite verificar a integridade dos arquivos e a experiência de navegação dos usuários de maneira segura.
 
@@ -134,7 +134,7 @@
 ---
 
 ### 07. Avaliação Interpares (Backup de Segurança 2026)
-- **📁 Pasta Técnica de Tecnologia**: `site_integracao_avaliacoes - BACKUP 2026 10 26`
+- **📁 Pasta Técnica de Tecnologia**: `site_integracao_avaliacoes_backup_2026_10_26`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, Python, JavaScript, CSS`
 - **🌐 URL de Acesso Online**: [https://avaliacao-interpares-2sem26-21-09-2.vercel.app/](https://avaliacao-interpares-2sem26-21-09-2.vercel.app/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/avaliacao_interpares_2sem26_21_09_26](https://github.com/minoru-yamanaka/avaliacao_interpares_2sem26_21_09_26)
@@ -144,7 +144,7 @@
 ---
 
 ### 08. Portal de Avaliação 360
-- **📁 Pasta Técnica de Tecnologia**: `SITE_AVALIACAO_360`
+- **📁 Pasta Técnica de Tecnologia**: `site_avaliacao_360`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_avaliacao_360](https://github.com/minoru-yamanaka/site_mackenzie_avaliacao_360)
@@ -154,20 +154,20 @@
 ---
 
 ### 09. Avaliação 360 (Protótipo)
-- **📁 Pasta Técnica de Tecnologia**: `SITE_AVALIACAO_360_prototipo`
+- **📁 Pasta Técnica de Tecnologia**: `site_avaliacao_360_prototipo`
 - **🛠️ Tecnologias Utilizadas**: `Node.js, JavaScript, HTML5, CSS`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/SITE_AVALIACAO_360_prototipo](https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/SITE_AVALIACAO_360_prototipo)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/site_avaliacao_360_prototipo](https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/site_avaliacao_360_prototipo)
 - **📝 Finalidade e Parecer Descritivo**:
   > Ambiente de prototipação e laboratório experimental da interface de Avaliação 360, utilizado para validar novas metodologias de formulários, escalas psicométricas e dinâmicas de feedback antes da implantação final. O protótipo serve para coletar impressões de usabilidade e ajustar as regras de negócio do sistema.
 
 ---
 
 ### 10. Sistema de Correção de Provas
-- **📁 Pasta Técnica de Tecnologia**: `SITE_CORRECAO_DE_PROVAS`
+- **📁 Pasta Técnica de Tecnologia**: `site_correcao_de_provas`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_ENVIO_DE_ATIVIDADES](https://github.com/minoru-yamanaka/SITE_ENVIO_DE_ATIVIDADES)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_envio_de_atividades](https://github.com/minoru-yamanaka/site_envio_de_atividades)
 - **📝 Finalidade e Parecer Descritivo**:
   > Ferramenta de processamento e correção informatizada de avaliações acadêmicas, incluindo conferência de gabaritos, cálculo automatizado de notas e geração de relatórios de desempenho dos estudantes. A solução padroniza a correção de exames teóricos e oferece métricas consolidadas sobre os índices de acerto por questão e disciplina.
 
@@ -217,7 +217,7 @@
 > *Sistemas para consolidação de séries históricas de notas, diários de classe com backend dedicado, controle de frequências, grades horárias dinâmicas e alocação de equipes de preceptoria.*
 
 ### 15. Mackenzie Academic Intelligence Database
-- **📁 Pasta Técnica de Tecnologia**: `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB`
+- **📁 Pasta Técnica de Tecnologia**: `site_mackenzie_academic_intelligence_db`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, Base de Dados Integrada`
 - **🌐 URL de Acesso Online**: [http://m1c0t1m5l3qr8cmj2mu1jesu.2.24.106.92.sslip.io](http://m1c0t1m5l3qr8cmj2mu1jesu.2.24.106.92.sslip.io)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_db](https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_db)
@@ -227,7 +227,7 @@
 ---
 
 ### 16. Academic Intelligence DB (Backup & Espelho)
-- **📁 Pasta Técnica de Tecnologia**: `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB - Copia`
+- **📁 Pasta Técnica de Tecnologia**: `site_mackenzie_academic_intelligence_db_copia`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, Base de Dados Integrada`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_db](https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_db)
@@ -237,7 +237,7 @@
 ---
 
 ### 17. Mackenzie Academic Intelligence Dashboard
-- **📁 Pasta Técnica de Tecnologia**: `SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DASHBOARD`
+- **📁 Pasta Técnica de Tecnologia**: `site_mackenzie_academic_intelligence_dashboard`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, ApexCharts, SheetJS`
 - **🌐 URL de Acesso Online**: [http://u2m74nd8km750rqvfszgqr0n.2.24.106.92.sslip.io/dashboard-notas/](http://u2m74nd8km750rqvfszgqr0n.2.24.106.92.sslip.io/dashboard-notas/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_dashboard](https://github.com/minoru-yamanaka/site_mackenzie_academic_intelligence_dashboard)
@@ -247,20 +247,20 @@
 ---
 
 ### 18. Diário Acadêmico Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DIARIO_ACADEMICO_MACKENZIE_DESENVOLVIMENTO - Copia`
+- **📁 Pasta Técnica de Tecnologia**: `site_diario_academico_mackenzie_desenvolvimento_copia`
 - **🛠️ Tecnologias Utilizadas**: `Node.js, Express, MySQL/Database, HTML5, CSS`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_DIARIO_ACADEMICO_MACKENZIE](https://github.com/minoru-yamanaka/SITE_DIARIO_ACADEMICO_MACKENZIE)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_diario_academico_mackenzie](https://github.com/minoru-yamanaka/site_diario_academico_mackenzie)
 - **📝 Finalidade e Parecer Descritivo**:
   > Sistema completo de diário de classe eletrônico com backend Node.js e banco de dados relacional, destinado ao controle de presenças, faltas, planos de aula e lançamento contínuo de notas pelos docentes. A ferramenta centraliza os registros oficiais das aulas ministradas e garante a rastreabilidade das informações exigidas pela coordenação.
 
 ---
 
 ### 19. Grade Horária Semanal
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO`
+- **📁 Pasta Técnica de Tecnologia**: `site_de_grade_horaria_semanal_desenvolvimento`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO](https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/site_de_grade_horaria_semanal_desenvolvimento](https://github.com/minoru-yamanaka/projetos_mackenzie_github/tree/main/site_de_grade_horaria_semanal_desenvolvimento)
 - **📝 Finalidade e Parecer Descritivo**:
   > Plataforma interativa para visualização dinâmica e gestão da grade horária semanal de aulas teóricas, estágios clínicos, laboratórios e atividades práticas dos diferentes períodos do curso. O sistema permite que docentes e discentes acompanhem os horários de forma atualizada, prevenindo conflitos de salas e turnos.
 
@@ -300,7 +300,7 @@
 > *Módulos de gestão e requisição de espaços laboratoriais, aulas de simulação realística, suporte a disciplinas integradoras e acompanhamento de estágios na atenção primária.*
 
 ### 23. Requisição para Aula Prática e Laboratórios
-- **📁 Pasta Técnica de Tecnologia**: `site_formulario_requisicao_aula_pratica_laboratório`
+- **📁 Pasta Técnica de Tecnologia**: `site_formulario_requisicao_aula_pratica_laboratorio`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS`
 - **🌐 URL de Acesso Online**: [https://site-formulario-requisicao-aula-pra.vercel.app/](https://site-formulario-requisicao-aula-pra.vercel.app/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_formulario_requisicao_aula_pratica_laboratorios](https://github.com/minoru-yamanaka/site_formulario_requisicao_aula_pratica_laboratorios)
@@ -333,10 +333,10 @@
 > *Portais de identificação fotográfica (carômetro), acolhimento de ingressantes, triagem de transferências e equivalências, monitoria acadêmica e emissão automatizada de declarações.*
 
 ### 26. Carômetro Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `SITE_CAROMETRO`
+- **📁 Pasta Técnica de Tecnologia**: `site_carometro`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_CAROMETRO](https://github.com/minoru-yamanaka/SITE_CAROMETRO)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_carometro](https://github.com/minoru-yamanaka/site_carometro)
 - **📝 Finalidade e Parecer Descritivo**:
   > Sistema visual de carômetro estudantil da Faculdade de Medicina do Mackenzie, projetado para permitir a identificação rápida e consulta dos perfis e fotografias dos alunos organizados por turma e período letivo. A plataforma facilita o reconhecimento facial pelos docentes e preceptores, fortalecendo a integração pedagógica e a gestão de presença em ambientes acadêmicos e hospitalares.
 
@@ -393,30 +393,30 @@
 ---
 
 ### 32. Envio de Atividades Acadêmicas
-- **📁 Pasta Técnica de Tecnologia**: `SITE_ENVIO_DE_ATIVIDADES`
+- **📁 Pasta Técnica de Tecnologia**: `site_envio_de_atividades`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_ENVIO_DE_ATIVIDADES](https://github.com/minoru-yamanaka/SITE_ENVIO_DE_ATIVIDADES)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_envio_de_atividades](https://github.com/minoru-yamanaka/site_envio_de_atividades)
 - **📝 Finalidade e Parecer Descritivo**:
   > Portal web para submissão digital de trabalhos acadêmicos, relatórios de estágio supervisionado e atividades complementares pelos discentes, registrando a data e hora exata da entrega com controle de prazos. A plataforma facilita o recolhimento das produções discentes e simplifica a conferência pelos professores responsáveis.
 
 ---
 
 ### 33. Gerenciador de Impressões Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `SITE_ENVIO_DE_IMPRESSOES`
+- **📁 Pasta Técnica de Tecnologia**: `site_envio_de_impressoes`
 - **🛠️ Tecnologias Utilizadas**: `HTML5, CSS3, JavaScript`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/SITE_ENVIO_DE_IMPRESSOES](https://github.com/minoru-yamanaka/SITE_ENVIO_DE_IMPRESSOES)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_envio_de_impressoes](https://github.com/minoru-yamanaka/site_envio_de_impressoes)
 - **📝 Finalidade e Parecer Descritivo**:
   > Interface para solicitação, triagem e controle da fila de impressão de materiais didáticos, provas e documentos oficiais junto à gráfica e reprografia da faculdade. A aplicação organiza o fluxo de pedidos dos departamentos, garantindo maior controle de cotas, prazos de entrega e redução de desperdícios de papel.
 
 ---
 
 ### 34. Chatbot Mackenzie (Desenvolvimento)
-- **📁 Pasta Técnica de Tecnologia**: `SITE_CHATBOT_MACKENZIE_DESENVOLVIMENTO`
+- **📁 Pasta Técnica de Tecnologia**: `site_chatbot_mackenzie_desenvolvimento`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, Node.js`
 - **🌐 URL de Acesso**: *Execução local / Servidor interno (sem deploy público)*
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/PROTOTIPO_CHATBOT_MACKENZIE](https://github.com/minoru-yamanaka/PROTOTIPO_CHATBOT_MACKENZIE)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/prototipo_chatbot_mackenzie](https://github.com/minoru-yamanaka/prototipo_chatbot_mackenzie)
 - **📝 Finalidade e Parecer Descritivo**:
   > Assistente virtual conversacional voltado ao atendimento e suporte contínuo a alunos e professores do curso de Medicina, fornecendo respostas automatizadas sobre cronogramas, avisos e rotinas acadêmicas. O projeto visa otimizar a comunicação institucional, reduzindo dúvidas recorrentes e direcionando os usuários aos canais oficiais da secretaria.
 
@@ -449,7 +449,7 @@
 > *Dashboards de consolidação de métricas de mídias sociais, campanhas de tráfego, alcance no Instagram e monitoramento de custos de aquisição e conversão.*
 
 ### 37. Dashboard de Marketing | Faculdade Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DASHBOARD_DE_MARKETING_FACULDADE_MACKENZIE`
+- **📁 Pasta Técnica de Tecnologia**: `site_dashboard_de_marketing_faculdade_mackenzie`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, ApexCharts, SheetJS`
 - **🌐 URL de Acesso Online**: [https://site-mackenzie-mkt-medicina-mackenz.vercel.app/](https://site-mackenzie-mkt-medicina-mackenz.vercel.app/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_mkt_medicina_mackenzie](https://github.com/minoru-yamanaka/site_mackenzie_mkt_medicina_mackenzie)
@@ -459,10 +459,10 @@
 ---
 
 ### 38. Dashboard de Marketing Size Mídias Fintech
-- **📁 Pasta Técnica de Tecnologia**: `SITE_DASHBOARD_DE_MARKETING_SIZE_MIDIAS_FINTECH`
+- **📁 Pasta Técnica de Tecnologia**: `site_dashboard_de_marketing_size_midias_fintech`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, ApexCharts, SheetJS`
 - **🌐 URL de Acesso Online**: [https://mkt-size-dashboard.vercel.app/](https://mkt-size-dashboard.vercel.app/)
-- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/MKT_SIZE_DASHBOARD](https://github.com/minoru-yamanaka/MKT_SIZE_DASHBOARD)
+- **📂 Repositório Git**: [https://github.com/minoru-yamanaka/mkt_size_dashboard](https://github.com/minoru-yamanaka/mkt_size_dashboard)
 - **📝 Finalidade e Parecer Descritivo**:
   > Dashboard analítico com visual em Glassmorphism e Dark Mode nativo para consolidação e visualização de dados de tráfego pago e mídias sociais. Processa planilhas dinamicamente para gerar análises comparativas de alcance, impressões, taxas de conversão e retorno sobre investimento em mídia.
 
@@ -472,7 +472,7 @@
 > *Aplicações de suporte à divulgação de tabelas de jogos, inscrições, pontuações de equipes e histórico de eventos recreativos e de convivência dos acadêmicos.*
 
 ### 39. Portal TP Caipira Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `TP_CAIPIRA_MACKENZIE`
+- **📁 Pasta Técnica de Tecnologia**: `tp_caipira_mackenzie`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS`
 - **🌐 URL de Acesso Online**: [https://site-mackenzie-tp-caipira-k1g433miq-minoru-yamanaka-s-projects.vercel.app](https://site-mackenzie-tp-caipira-k1g433miq-minoru-yamanaka-s-projects.vercel.app)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_tp_caipira](https://github.com/minoru-yamanaka/site_mackenzie_tp_caipira)
@@ -482,7 +482,7 @@
 ---
 
 ### 40. Banco de Dados TP Caipira Mackenzie
-- **📁 Pasta Técnica de Tecnologia**: `TP_CAIPIRA_MACKENZIE_DB`
+- **📁 Pasta Técnica de Tecnologia**: `tp_caipira_mackenzie_db`
 - **🛠️ Tecnologias Utilizadas**: `JavaScript, HTML5, CSS, Base de Dados Integrada`
 - **🌐 URL de Acesso Online**: [http://fx6z7ntkte4xf5l4m9vd21sn.2.24.106.92.sslip.io/](http://fx6z7ntkte4xf5l4m9vd21sn.2.24.106.92.sslip.io/)
 - **📂 Repositório Git**: [https://github.com/minoru-yamanaka/site_mackenzie_tp_caipira_db](https://github.com/minoru-yamanaka/site_mackenzie_tp_caipira_db)
@@ -492,6 +492,6 @@
 ---
 
 ## 📌 Metadados da Entrega
-- **Organização do Documento**: Estruturado por Títulos Oficiais das Aplicações e Eixos Temáticos de Governança.
+- **Padrão de Nomenclatura**: snake_case estrito (letras minúsculas, sem acentos, palavras separadas por underline).
 - **Total de Projetos Catalogados**: 40 pastas de tecnologia.
 - **Arquivos Gerados**: `README.md` e `Catalogo_de_Pastas_de_Tecnologia_Mackenzie.docx`

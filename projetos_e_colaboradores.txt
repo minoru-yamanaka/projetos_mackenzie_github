@@ -3,47 +3,47 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
 ============================================================
 
 1. Projeto: Carômetro Mackenzie
-   Pasta: SITE_CAROMETRO
+   Pasta: site_carometro
    Colaboradores: Minoru Yamanaka, Augusto Gottsfritz
 ------------------------------------------------------------
 2. Projeto: Chatbot Mackenzie - Desenvolvimento
-   Pasta: SITE_CHATBOT_MACKENZIE_DESENVOLVIMENTO
+   Pasta: site_chatbot_mackenzie_desenvolvimento
    Colaboradores: Minoru Yamanaka, Guilherme Vergara
 ------------------------------------------------------------
 3. Projeto: Sistema de Correção de Provas
-   Pasta: SITE_CORRECAO_DE_PROVAS
+   Pasta: site_correcao_de_provas
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 4. Projeto: Grade Horária Semanal
-   Pasta: SITE_DE_GRADE_HORARIA_SEMANAL_DESENVOLVIMENTO
+   Pasta: site_de_grade_horaria_semanal_desenvolvimento
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 5. Projeto: Diário Acadêmico Mackenzie
-   Pasta: SITE_DIARIO_ACADEMICO_MACKENZIE_DESENVOLVIMENTO - Copia
+   Pasta: site_diario_academico_mackenzie_desenvolvimento_copia
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 6. Projeto: Central de Documentos Mackenzie
-   Pasta: SITE_DOCUMENTOS
+   Pasta: site_documentos
    Colaboradores: Minoru Yamanaka, Margarete Jesus, Lícia Porfirio
 ------------------------------------------------------------
 7. Projeto: Ambiente de Testes - Documentos
-   Pasta: SITE_DOCUMENTOS_TESTES
+   Pasta: site_documentos_testes
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 8. Projeto: Envio de Atividades Acadêmicas
-   Pasta: SITE_ENVIO_DE_ATIVIDADES
+   Pasta: site_envio_de_atividades
    Colaboradores: Minoru Yamanaka, Márcia Soares, Sigisfredo Brenelli
 ------------------------------------------------------------
 9. Projeto: Gerenciador de Impressões Mackenzie
-   Pasta: SITE_ENVIO_DE_IMPRESSOES
+   Pasta: site_envio_de_impressoes
    Colaboradores: Minoru Yamanaka, Margarete Jesus, João Tadei
 ------------------------------------------------------------
 10. Projeto: Dashboard de Marketing | Faculdade Mackenzie
-   Pasta: SITE_DASHBOARD_DE_MARKETING_FACULDADE_MACKENZIE
+   Pasta: site_dashboard_de_marketing_faculdade_mackenzie
    Colaboradores: Minoru Yamanaka, Eduarda Coutinho, Bruno Coutinho
 ------------------------------------------------------------
 11. Projeto: 🎓 Mackenzie Academic Intelligence Dashboard - Consome excel
-   Pasta: SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DASHBOARD
+   Pasta: site_mackenzie_academic_intelligence_dashboard
    Colaboradores: Minoru Yamanaka, Guilherme Vergara
 ------------------------------------------------------------
 12. Projeto: 🏥 Homeostase Mack V4 - Sistema de Gerenciamento & Dashboard de Mecanismos de Homeostase
@@ -55,15 +55,15 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka, Guilherme Vergara, Beatriz Coviello, Gabriel Abreu, Enzo Marchi, Eduarda Coutinho, Bruno Coutinho
 ------------------------------------------------------------
 14. Projeto: Teste de Progresso Consórcio Caipira
-   Pasta: TP_CAIPIRA_MACKENZIE
+   Pasta: tp_caipira_mackenzie
    Colaboradores: Minoru Yamanaka, Guilherme Vergara, Viviane Capel
 ------------------------------------------------------------
 15. Projeto: Dashboard de Marketing | Size Mídias & Fintech
-   Pasta: SITE_DASHBOARD_DE_MARKETING_SIZE_MIDIAS_FINTECH
+   Pasta: site_dashboard_de_marketing_size_midias_fintech
    Colaboradores: Minoru Yamanaka, Bruno Coutinho, Eduarda Coutinho
 ------------------------------------------------------------
 16. Projeto: Portal de Envio e Gerenciamento de Atividades
-   Pasta: SITE_AVALIACAO_360
+   Pasta: site_avaliacao_360
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 17. Projeto: 🏥 MackMEDS V4 - Sistema de Gerenciamento & Dashboard de Competências Médicas
@@ -71,15 +71,15 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka, Guilherme Vergara, Pedro Hauy
 ------------------------------------------------------------
 18. Projeto: Portal de Envio e Gerenciamento de Atividades
-   Pasta: SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB - Copia
+   Pasta: site_mackenzie_academic_intelligence_db_copia
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 19. Projeto: Teste de Progresso Consórcio Caipira DB
-   Pasta: TP_CAIPIRA_MACKENZIE_DB
+   Pasta: tp_caipira_mackenzie_db
    Colaboradores: Minoru Yamanaka, Guilherme Vergara, Viviane Capel
 ------------------------------------------------------------
 20. Projeto: Avaliacao 360 Prototipo
-   Pasta: SITE_AVALIACAO_360_prototipo
+   Pasta: site_avaliacao_360_prototipo
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 21. Projeto: Enamed Pesquisa
@@ -91,7 +91,7 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka, Márcia Soares
 ------------------------------------------------------------
 23. Projeto: Mackenzie Academic Intelligence Database (Portal de Dashboard de Notas)
-   Pasta: SITE_MACKENZIE_ACADEMIC_INTELLIGENCE_DB
+   Pasta: site_mackenzie_academic_intelligence_db
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 24. Projeto: Dashboard Calendário — Mackenzie Medicina
@@ -119,7 +119,7 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka, Gabriel Abreu
 ------------------------------------------------------------
 30. Projeto: Requisição para Aula Prática - Medicina Mackenzie Alphaville
-   Pasta: site_formulario_requisicao_aula_pratica_laboratório
+   Pasta: site_formulario_requisicao_aula_pratica_laboratorio
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 31. Projeto: Validador de Equivalência Curricular - Medicina Mackenzie
@@ -151,7 +151,7 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 38. Projeto: 📊 Portal de Avaliação Interpares 2026.2 | Aprendizagem Baseada em Problemas (PBL)
-   Pasta: site_integracao_avaliacoes - BACKUP 2026 10 26
+   Pasta: site_integracao_avaliacoes_backup_2026_10_26
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 39. Projeto: 🏥 Organograma Interativo & Perfis Profissionais (FCSV - Mackenzie)
@@ -159,6 +159,6 @@ LISTA DE PROJETOS E SEUS COLABORADORES - MACKENZIE
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
 40. Projeto: SIGA-NDE • Sistema Integrado de Atas Acadêmicas e Evidências (NDE e Colegiados)
-   Pasta: site_sistema_integrado_de_atas_e_evidencias_academicas _nde_e_colegiados
+   Pasta: site_sistema_integrado_de_atas_e_evidencias_academicas_nde_e_colegiados
    Colaboradores: Minoru Yamanaka
 ------------------------------------------------------------
